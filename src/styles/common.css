@@ -1,0 +1,94 @@
+
+/* ===== Casino 777 Overview Styling ===== */
+div.carousel-container:has(div.carousel-tile[data-id="f_600015188"]),   /* 777 Blackjack */ 
+div.carousel-container:has(div.carousel-tile[data-id="f_600014460"]) {  /* 777 BlackjackX */ 
+  display: none;
+}
+div.carousel-container > div.carousel-tile[data-id="f_600014464"] {     /* 777 Auto Mega Roulette */ 
+} 
+div.carousel-container > div.carousel-tile[data-id="f_600014465"] {     /* 777 Auto Roulette */ 
+}
+div.carousel-container > div.carousel-tile[data-id="f_600014466"] {     /* 777 Auto Speed Roulette */ 
+}
+div.carousel-container > div.carousel-tile[data-id="f_600006765"] {     /* Green Roulette */ 
+}
+div.carousel-row:first-of-type {
+  justify-content: space-evenly;
+  display: flex;
+  padding: 40px;
+}
+/* ===================================== */
+
+#jaxxerroot {
+  /* Gold */
+  --jagger-gold-light:   #EDD271;
+  --jagger-gold:         #D4AF37;
+  --jagger-gold-dark:    #A8842D;
+
+  /* Casino Red */
+  --jagger-red-light:    #E07B8F;
+  --jagger-red:          #C72C41;
+  --jagger-red-dark:     #8F1F2B;
+
+  /* Deep Emerald */
+  --jagger-green-light:  #4F8B5A;
+  --jagger-green:        #1C4F2A;
+  --jagger-green-dark:   #153B20;
+
+  /* Midnight Black */
+  --jagger-black-light:  #33302D;
+  --jagger-black:        #0D0C0A;
+  --jagger-black-dark:   #000000;
+
+  /* Vintage Ivory */
+  --jagger-ivory-light:  #FFFFFF;
+  --jagger-ivory:        #F5F2EB;
+  --jagger-ivory-dark:   #CCC7BE;
+    
+  --j-filter-red-dark:    brightness(0) saturate(100%) invert(11%) sepia(95%) saturate(2690%) hue-rotate(340deg) brightness(100%) contrast(89%) blur(0.01rem);
+  --j-filter-gold-light:  brightness(0) saturate(100%) invert(78%) sepia(78%) saturate(282%) hue-rotate(357deg) brightness(99%) contrast(87%) blur(0.01rem);
+  --j-filter-gold:        brightness(0) saturate(100%) invert(89%) sepia(10%) saturate(2879%) hue-rotate(346deg) brightness(83%) contrast(100%) blur(0.01rem);
+  --j-filter-black-light: brightness(0) saturate(100%) invert(14%) sepia(4%) saturate(1039%) hue-rotate(349deg) brightness(98%) contrast(86%) blur(0.01rem);
+  --j-filter-ivory:       brightness(0) saturate(100%) invert(92%) sepia(5%) saturate(885%) hue-rotate(323deg) brightness(109%) contrast(92%) blur(0.01rem);
+
+  --j-background: var(--jagger-green);
+  --j-border: 2px solid var(--jagger-gold);
+  --j-border-radius: 12px;
+  --j-border-disabled: 2px solid var(--jagger-red-dark);
+  --j-outline: 2px solid var(--jagger-green);
+  --j-boxshadow: 2px 2px 4px 1px var(--jagger-black);
+  --j-color: var(--jagger-black);
+  --j-color-hightlight: var(--jagger-gold);
+  --j-textshadow: 0.04rem 0.04rem #222;
+  --j-textshadow-highlight: 1px 1px var(--jagger-black);
+
+  --j-enabled-foreground: var(--jagger-gold);/*#2D80A7; /*#33BECC;  /* 36A2EB */
+  --j-enabled-background: var(--jagger-green);  /*#D56231DD;  /* FF9F40DD */
+  --j-disabled-foreground: var(--jagger-red-dark);   /*#B5BAB6; */
+  --j-disabled-background: var(--jagger-green);  /*#2F2D30AA;*/
+  --j-slider-enabled-background: var(--jagger-black);
+  --j-slider-disabled-background: var(--jagger-gold);
+  --j-slider-disabled-foreground: var(--jagger-red-dark);
+  --j-slider-icon-enabled: var(--j-filter-gold-light);
+  --j-slider-icon-disabled: var(--j-filter-red-dark);
+  --j-checkbox-unchecked: var(--jagger-red-dark);
+  --j-text-color: var(--jagger-black);
+  --j-border-enabled: var(--jagger-gold);
+  --j-outline-enabled: var(--jagger-green);
+  --j-outline-disabled: var(--jagger-green);
+  --j-expandswitch-background: var(--jagger-green);
+  --j-expandswitch-button-enabled: var(--jagger-gold);
+  --j-expandswitch-button-disabled: var(--jagger-red-dark);
+
+  font-family: Barlow;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style : normal;
+  font-size: 16px;
+
+  &:has(#jaggersettings .expander input:checked) {
+    #jaggerpanel .jbpanelcontainer {
+      left: 0px
+    }
+  }
+}

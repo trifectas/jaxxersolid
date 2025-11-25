@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "Jaxxer",
+  "description": "Joseph Jagger Extension",
+  "version": "1.0",
+  "icons": {
+    "128": "src/assets/jagger_logo.png"
+  },
+  "content_scripts": [{
+      "css": [
+        "src/assets/jaxxer.css"
+      ],
+      "matches": [
+        "https://www.google.com/"
+      ],
+      "run_at": "document_start"
+    }, {
+      "js": [
+        "src/jaxxer.es.js"
+      ],
+      "matches": [
+        "https://www.google.com/"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "src/jaxxer_worker.es.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/assets/jagger_logo.png",
+        "src/assets/nosound.png",
+        "src/assets/sound.png"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "permissions": [
+    "nativeMessaging",
+    "management",
+    "activeTab",
+    "downloads",
+    "scripting",
+    "storage",
+    "tabs",
+    "unlimitedStorage"
+  ]
+}

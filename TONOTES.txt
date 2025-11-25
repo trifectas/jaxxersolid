@@ -1,0 +1,10 @@
+super useful repo for solid with jwt and gloabl sotre
+
+
+https://github.com/solidjs/solid-realworld/blob/main/src/store/createAgent.js
+
+https://github.com/solidjs/solid-todomvc
+
+
+https://andi.dev/blog/solid-resource-storage/
+https://github.com/andi23rosca/solid-storage-example/blob/main/src/components/SongsResource.tsx

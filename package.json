@@ -1,0 +1,44 @@
+{
+  "name": "jaxxer",
+  "version": "0.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "build-watch": "vite build --mode development --watch --config ./vite.config.js",
+    "serve": "vite preview"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "@unocss/preset-web-fonts": "^66.1.3",
+    "unocss": "^66.1.3",
+    "vite": "^6.0.0",
+    "vite-plugin-solid": "^2.11.6"
+  },
+  "dependencies": {
+    "@corvu/drawer": "^0.2.4",
+    "@iconify-json/logos": "^1.2.4",
+    "@kobalte/core": "^0.13.10",
+    "@unocss/core": "^66.1.3",
+    "@unocss/preset-attributify": "^66.1.3",
+    "@unocss/preset-icons": "^66.1.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "solid-js": "^1.9.5",
+    "solid-persistent": "^0.1.0",
+    "tailwind-merge": "^3.3.0",
+    "unocss-preset-animations": "^1.2.1"
+  },
+  "module": "./ext/jaxxer.es.js",
+  "exports": {
+    ".": {
+      "import": "./ext/jaxxer.es.js"
+    },
+    "./secondary": {
+      "import": "./ext/jaxxer_worker.es.js"
+    }
+  }
+}

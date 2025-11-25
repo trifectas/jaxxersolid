@@ -1,0 +1,79 @@
+
+@property --switch-on-icon {
+  syntax: "<url>";
+  inherits: false;
+  initial-value: cornflowerblue;
+}
+
+@property --switch-off-icon {
+  syntax: "<url>";
+  inherits: false;
+  initial-value: cornflowerblue;
+}
+
+
+.switch {
+  font-size: 17px;
+  position: relative;
+  display: inline-block;
+  width: 3.5em;
+  height: 2em;
+
+  input {   
+    opacity: 0;
+    width: 0;
+    height: 0;
+
+    &:checked + .slider {
+      border: 2px solid var(--j-enabled-foreground);
+    }
+
+    &:checked + .slider:before {
+      transform: translateX(1.5em);
+      background-color: var(--j-slider-enabled-background);
+    }
+
+    &:checked + .slider:after {
+      transform: translateX(1.5em);
+      background-image: var(--switch-on-icon);
+      filter: var(--j-slider-icon-enabled);
+    }
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    border: 2px solid var(--j-slider-disabled-foreground);
+    border-radius: 50px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+    &:before {
+      position: absolute;
+      content: "";
+      height: 1.4em;
+      width: 1.4em;
+      left: 0.2em;
+      bottom: 0.2em;
+      background-color: var(--j-slider-disabled-background);
+      border-radius: inherit;
+      transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+    }
+
+    &:after {
+      position: absolute;
+      content: "";
+      height: 1.4em;
+      width: 1.4em;
+      left: 0.2em;
+      bottom: 0.2em;
+      background-image: var(--switch-off-icon);
+      filter: var(--j-slider-icon-disabled);
+      background-size: 70% 70%;
+      background-repeat: no-repeat;
+      background-position-x: center;
+      background-position-y: center;
+      transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+    }
+  } 
+}
